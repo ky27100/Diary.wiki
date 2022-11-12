@@ -1,3 +1,11 @@
+## Linux File 종류
+- Directory File
+- Link File
+- 장치 File
+
+
+
+
 ## Linux Command
 - mkdir : 디렉토리 생성
 - rmdir : 디렉토리 삭제
