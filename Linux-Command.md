@@ -1,7 +1,7 @@
 ## Linux File 종류
-- Directory File
-- Link File
-- 장치 File
+- d: Directory File
+- l: Link File
+- b: Block Device File - usb etc...
 
 ## Linux Command
 - mkdir : 디렉토리 생성
