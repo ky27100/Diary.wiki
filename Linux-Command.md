@@ -1,0 +1,7 @@
+## Linux Command
+- mkdir : 디렉토리 생성
+- rmdir : 디렉토리 삭제
+- touch : 빈파일 생성
+- mv : 파일 이동/변경
+- rm : 파일 삭제
+- cp : 파일 복사
