@@ -11,3 +11,6 @@
 - rm : 파일 삭제
 - rm -r : file, directory 삭제
 - cp : 파일 복사
+
+## 파일 압축
+![tar](https://github.com/ky27100/Diary/blob/main/images/tar.png)
