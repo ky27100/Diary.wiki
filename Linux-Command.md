@@ -1,7 +1,7 @@
 ## Linux File
 - 일반 
--- Text
--- Binary
+  - Text
+  - Binary
 - 특수
 
 - d: Directory File
