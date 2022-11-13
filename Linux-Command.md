@@ -1,7 +1,5 @@
 ![file](https://github.com/ky27100/Diary/blob/main/images/file.png)
-- d: Directory File
-- l: Link File
-- b: Block Device File - usb etc...
+- 일반파일 : Text or Binary
 
 ## Linux Command
 - mkdir : 디렉토리 생성
