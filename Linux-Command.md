@@ -1,4 +1,9 @@
-## Linux File 종류
+## Linux File
+- 일반 
+-- Text
+-- Binary
+- 특수
+
 - d: Directory File
 - l: Link File
 - b: Block Device File - usb etc...
