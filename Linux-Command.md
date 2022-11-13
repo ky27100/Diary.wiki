@@ -14,3 +14,6 @@
 
 ## 파일 압축
 ![tar](https://github.com/ky27100/Diary/blob/main/images/tar.png)
+
+## 부팅 순서
+![부팅순서](https://github.com/ky27100/Diary/blob/main/images/booting.png)
