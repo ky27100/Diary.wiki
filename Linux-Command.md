@@ -17,3 +17,6 @@
 
 ## 부팅 순서
 ![부팅순서](https://github.com/ky27100/Diary/blob/main/images/booting.png)
+
+## shell 스크립트 실행순서
+![shell script](https://github.com/ky27100/Diary/blob/main/images/shellscript.png)
