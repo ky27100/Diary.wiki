@@ -1,9 +1,4 @@
-## Linux File
-- 일반 
-  - Text
-  - Binary
-- 특수
-
+![file](https://github.com/ky27100/Diary/blob/main/images/file.png)
 - d: Directory File
 - l: Link File
 - b: Block Device File - usb etc...
